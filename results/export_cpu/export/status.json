@@ -1,0 +1,5 @@
+{"date": "8/16/2026", "time": "17:48:4", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR export."}
+{"date": "8/16/2026", "time": "17:48:9", "status": "RUNNING", "verbosity": "INFO", "message": "ONNX file stored at /home/mahi/Documents/human_detection/results/cpu_model.onnx"}
+{"date": "8/16/2026", "time": "17:48:9", "status": "RUNNING", "verbosity": "INFO", "message": "Export finished successfully."}
+{"date": "8/17/2026", "time": "8:28:13", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR export."}
+{"date": "8/17/2026", "time": "9:47:32", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR export."}
