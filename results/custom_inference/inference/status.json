@@ -1,0 +1,27 @@
+{"date": "8/22/2026", "time": "11:21:5", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR inference."}
+{"date": "8/22/2026", "time": "11:21:5", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_219.pth"}
+{"date": "8/22/2026", "time": "11:21:5", "status": "FAILURE", "verbosity": "INFO", "message": "File system error: Provided class map  does not exist!"}
+{"date": "8/22/2026", "time": "11:22:44", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR inference."}
+{"date": "8/22/2026", "time": "11:22:44", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_219.pth"}
+{"date": "8/22/2026", "time": "11:22:44", "status": "FAILURE", "verbosity": "INFO", "message": "File system error: Provided class map  does not exist!"}
+{"date": "8/22/2026", "time": "11:30:5", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR inference."}
+{"date": "8/22/2026", "time": "11:30:5", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_219.pth"}
+{"date": "8/22/2026", "time": "11:30:5", "status": "FAILURE", "verbosity": "INFO", "message": "File system error: Provided class map  does not exist!"}
+{"date": "8/22/2026", "time": "11:34:0", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR inference."}
+{"date": "8/22/2026", "time": "11:34:0", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_219.pth"}
+{"date": "8/22/2026", "time": "11:34:0", "status": "FAILURE", "verbosity": "INFO", "message": "File system error: Provided class map  does not exist!"}
+{"date": "8/22/2026", "time": "11:35:23", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR inference."}
+{"date": "8/22/2026", "time": "11:35:23", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_219.pth"}
+{"date": "8/22/2026", "time": "11:35:23", "status": "FAILURE", "verbosity": "INFO", "message": "File system error: Provided class map  does not exist!"}
+{"date": "8/22/2026", "time": "11:42:41", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR inference."}
+{"date": "8/22/2026", "time": "11:42:41", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_219.pth"}
+{"date": "8/22/2026", "time": "11:42:41", "status": "FAILURE", "verbosity": "INFO", "message": "File system error: No valid image with extensions ('.jpg', '.jpeg', '.png', '.bmp', '.JPEG', '.JPG', '.PNG') or h5 files found in the provided directories"}
+{"date": "8/22/2026", "time": "12:12:45", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR inference."}
+{"date": "8/22/2026", "time": "12:12:45", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_219.pth"}
+{"date": "8/22/2026", "time": "12:12:46", "status": "FAILURE", "verbosity": "INFO", "message": "Parameter validation error: Dataset size (1) is smaller than the total batch size (2). Not enough data for inference."}
+{"date": "8/22/2026", "time": "12:15:44", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR inference."}
+{"date": "8/22/2026", "time": "12:15:44", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_219.pth"}
+{"date": "8/22/2026", "time": "12:15:46", "status": "RUNNING", "verbosity": "INFO", "message": "Inference finished successfully."}
+{"date": "8/22/2026", "time": "12:19:0", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR inference."}
+{"date": "8/22/2026", "time": "12:19:0", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_219.pth"}
+{"date": "8/22/2026", "time": "12:19:2", "status": "RUNNING", "verbosity": "INFO", "message": "Inference finished successfully."}

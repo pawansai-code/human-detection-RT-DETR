@@ -5,7 +5,6 @@ Machine Learning pipeline for detecting humans from aerial/drone footage using R
 ## Tech Stack
 - PyTorch
 - OpenCV
-- ONNX Runtime
 - RT-DETR (Real-Time DEtection TRansformer)
 
 ## Folder Structure

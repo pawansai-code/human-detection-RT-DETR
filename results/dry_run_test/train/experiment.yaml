@@ -16,7 +16,7 @@ wandb:
   run_id: ''
 model:
   pretrained_backbone_path: null
-  backbone: resnet_18
+  backbone: resnet_50
   train_backbone: true
   load_teacher_enc_dec: false
   num_queries: 300
@@ -74,11 +74,11 @@ model:
     checkpoint: null
 dataset:
   train_data_sources:
-  - image_dir: /home/mahi/Documents/human_detection/data/processed/train/images
-    json_file: /home/mahi/Documents/human_detection/data/processed/train/annotations.json
+  - image_dir: /home/mahi/Documents/human_detection/data/processed/train
+    json_file: /home/mahi/Documents/human_detection/data/processed/train/_annotations.coco.json
   val_data_sources:
-    image_dir: /home/mahi/Documents/human_detection/data/processed/val/images
-    json_file: /home/mahi/Documents/human_detection/data/processed/val/annotations.json
+    image_dir: /home/mahi/Documents/human_detection/data/processed/valid
+    json_file: /home/mahi/Documents/human_detection/data/processed/valid/_annotations.coco.json
   test_data_sources: null
   infer_data_sources: null
   quant_calibration_data_sources: null
@@ -87,7 +87,7 @@ dataset:
   remap_mscoco_category: false
   pin_memory: true
   dataset_type: serialized
-  num_classes: 1
+  num_classes: 2
   eval_class_ids: null
   augmentation:
     multi_scales:
@@ -120,7 +120,7 @@ train:
   cudnn:
     benchmark: false
     deterministic: true
-  num_epochs: 50
+  num_epochs: 500
   checkpoint_interval: 1
   checkpoint_interval_unit: epoch
   validation_interval: 1
