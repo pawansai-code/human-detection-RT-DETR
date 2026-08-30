@@ -1,0 +1,2 @@
+{"date": "8/27/2026", "time": "13:40:33", "status": "STARTED", "verbosity": "INFO", "message": "Starting rtdetr gen_trt_engine."}
+{"date": "8/27/2026", "time": "13:43:31", "status": "RUNNING", "verbosity": "INFO", "message": "Gen_trt_engine finished successfully."}

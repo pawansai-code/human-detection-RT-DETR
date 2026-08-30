@@ -1,0 +1,8 @@
+{"date": "8/25/2026", "time": "6:34:18", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR inference."}
+{"date": "8/25/2026", "time": "6:34:18", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_019.pth"}
+{"date": "8/26/2026", "time": "12:33:40", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR inference."}
+{"date": "8/26/2026", "time": "12:33:40", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_030.pth"}
+{"date": "8/26/2026", "time": "12:34:3", "status": "RUNNING", "verbosity": "INFO", "message": "Inference finished successfully."}
+{"date": "8/27/2026", "time": "11:49:51", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR inference."}
+{"date": "8/27/2026", "time": "11:49:51", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_030.pth"}
+{"date": "8/27/2026", "time": "11:50:14", "status": "RUNNING", "verbosity": "INFO", "message": "Inference finished successfully."}

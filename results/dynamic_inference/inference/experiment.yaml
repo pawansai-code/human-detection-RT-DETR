@@ -79,10 +79,12 @@ dataset:
   val_data_sources:
     image_dir: /home/mahi/Documents/human_detection/data/processed/valid
     json_file: /home/mahi/Documents/human_detection/data/processed/valid/_annotations.coco.json
-  test_data_sources: null
+  test_data_sources:
+    image_dir: /home/mahi/Documents/human_detection/data/processed/test
+    json_file: /home/mahi/Documents/human_detection/data/processed/test/_annotations.coco.json
   infer_data_sources:
     image_dir: /home/mahi/Documents/human_detection/data/my_test_images/
-    classmap: /home/mahi/Documents/human_detection/data/processed/classes.txt
+    classmap: /home/mahi/Documents/human_detection/configs/classmap.txt
   quant_calibration_data_sources: null
   batch_size: 1
   workers: 4
@@ -122,8 +124,8 @@ train:
   cudnn:
     benchmark: false
     deterministic: true
-  num_epochs: 500
-  checkpoint_interval: 10
+  num_epochs: 50
+  checkpoint_interval: 1
   checkpoint_interval_unit: epoch
   validation_interval: 1
   resume_training_checkpoint_path: null
@@ -141,7 +143,7 @@ train:
   optim:
     optimizer: AdamW
     monitor_name: val_loss
-    lr: 0.0002
+    lr: 5.0e-05
     lr_backbone: 2.0e-05
     momentum: 0.9
     weight_decay: 0.0001
@@ -172,13 +174,12 @@ inference:
   gpu_ids:
   - 0
   num_nodes: 1
-  checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/rtdetr_model_latest.pth
+  checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_030.pth
   trt_engine: null
   results_dir: /home/mahi/Documents/human_detection/results/dynamic_inference/inference
   batch_size: -1
-  color_map:
-    human: green
-  conf_threshold: 0.3
+  color_map: null
+  conf_threshold: 0.1
   is_internal: false
   input_width: null
   input_height: null

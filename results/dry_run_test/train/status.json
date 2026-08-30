@@ -7,3 +7,52 @@
 {"date": "8/22/2026", "time": "7:35:21", "status": "RUNNING", "verbosity": "INFO", "message": "Train metrics generated.", "kpi": {"train_loss": 36.52051544189453}}
 {"date": "8/22/2026", "time": "7:35:21", "status": "RUNNING", "verbosity": "INFO", "message": "Training loop complete.", "kpi": {"train_loss": 36.52051544189453}}
 {"date": "8/22/2026", "time": "7:35:22", "status": "RUNNING", "verbosity": "INFO", "message": "Train finished successfully.", "kpi": {"train_loss": 36.52051544189453}}
+{"date": "8/25/2026", "time": "5:27:11", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR train."}
+{"date": "8/25/2026", "time": "5:27:12", "status": "STARTED", "verbosity": "INFO", "message": "Starting Training Loop."}
+{"date": "8/25/2026", "time": "5:27:14", "status": "RUNNING", "verbosity": "INFO", "message": "Validation mAP : 0.0"}
+{"date": "8/25/2026", "time": "5:27:14", "status": "RUNNING", "verbosity": "INFO", "message": "Validation mAP50 : 0.0"}
+{"date": "8/25/2026", "time": "5:27:14", "status": "RUNNING", "verbosity": "INFO", "message": "Eval metrics generated.", "kpi": {"val_mAP": "0.0", "val_mAP50": "0.0", "val_loss": 2.629390001296997}}
+{"epoch": 0, "step": 1, "max_epoch": 0, "max_step": 1, "time_per_epoch": "0:00:02.406636", "time_per_step": "0:00:01.550076", "eta": "0:00:00", "date": "8/25/2026", "time": "5:27:14", "status": "RUNNING", "verbosity": "INFO", "message": "Training loop in progress", "kpi": {"val_mAP": "0.0", "val_mAP50": "0.0", "val_loss": 2.629390001296997}}
+{"date": "8/25/2026", "time": "5:27:14", "status": "RUNNING", "verbosity": "INFO", "message": "Train metrics generated.", "kpi": {"train_loss": 36.52051544189453}}
+{"date": "8/25/2026", "time": "5:27:14", "status": "RUNNING", "verbosity": "INFO", "message": "Training loop complete.", "kpi": {"train_loss": 36.52051544189453}}
+{"date": "8/25/2026", "time": "5:27:14", "status": "RUNNING", "verbosity": "INFO", "message": "Train finished successfully.", "kpi": {"train_loss": 36.52051544189453}}
+{"date": "8/25/2026", "time": "5:36:56", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR train."}
+{"date": "8/25/2026", "time": "5:36:57", "status": "STARTED", "verbosity": "INFO", "message": "Starting Training Loop."}
+{"date": "8/25/2026", "time": "5:36:59", "status": "RUNNING", "verbosity": "INFO", "message": "Validation mAP : 0.0"}
+{"date": "8/25/2026", "time": "5:36:59", "status": "RUNNING", "verbosity": "INFO", "message": "Validation mAP50 : 0.0"}
+{"date": "8/25/2026", "time": "5:36:59", "status": "RUNNING", "verbosity": "INFO", "message": "Eval metrics generated.", "kpi": {"val_mAP": "0.0", "val_mAP50": "0.0", "val_loss": 2.629390001296997}}
+{"epoch": 0, "step": 1, "max_epoch": 0, "max_step": 1, "time_per_epoch": "0:00:02.402898", "time_per_step": "0:00:01.602744", "eta": "0:00:00", "date": "8/25/2026", "time": "5:36:59", "status": "RUNNING", "verbosity": "INFO", "message": "Training loop in progress", "kpi": {"val_mAP": "0.0", "val_mAP50": "0.0", "val_loss": 2.629390001296997}}
+{"date": "8/25/2026", "time": "5:36:59", "status": "RUNNING", "verbosity": "INFO", "message": "Train metrics generated.", "kpi": {"train_loss": 36.52051544189453}}
+{"date": "8/25/2026", "time": "5:36:59", "status": "RUNNING", "verbosity": "INFO", "message": "Training loop complete.", "kpi": {"train_loss": 36.52051544189453}}
+{"date": "8/25/2026", "time": "5:37:0", "status": "RUNNING", "verbosity": "INFO", "message": "Train finished successfully.", "kpi": {"train_loss": 36.52051544189453}}
+{"date": "8/25/2026", "time": "6:12:29", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR train."}
+{"date": "8/25/2026", "time": "6:12:30", "status": "STARTED", "verbosity": "INFO", "message": "Starting Training Loop."}
+{"date": "8/25/2026", "time": "6:18:58", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR train."}
+{"date": "8/25/2026", "time": "6:18:58", "status": "STARTED", "verbosity": "INFO", "message": "Starting Training Loop."}
+{"date": "8/25/2026", "time": "6:19:0", "status": "RUNNING", "verbosity": "INFO", "message": "Validation mAP : 0.0"}
+{"date": "8/25/2026", "time": "6:19:0", "status": "RUNNING", "verbosity": "INFO", "message": "Validation mAP50 : 0.0"}
+{"date": "8/25/2026", "time": "6:19:0", "status": "RUNNING", "verbosity": "INFO", "message": "Eval metrics generated.", "kpi": {"val_mAP": "0.0", "val_mAP50": "0.0", "val_loss": 2.629390001296997}}
+{"epoch": 0, "step": 1, "max_epoch": 0, "max_step": 1, "time_per_epoch": "0:00:02.419487", "time_per_step": "0:00:01.517674", "eta": "0:00:00", "date": "8/25/2026", "time": "6:19:1", "status": "RUNNING", "verbosity": "INFO", "message": "Training loop in progress", "kpi": {"val_mAP": "0.0", "val_mAP50": "0.0", "val_loss": 2.629390001296997}}
+{"date": "8/25/2026", "time": "6:19:1", "status": "RUNNING", "verbosity": "INFO", "message": "Train metrics generated.", "kpi": {"train_loss": 36.52051544189453}}
+{"date": "8/25/2026", "time": "6:19:1", "status": "RUNNING", "verbosity": "INFO", "message": "Training loop complete.", "kpi": {"train_loss": 36.52051544189453}}
+{"date": "8/25/2026", "time": "6:19:1", "status": "RUNNING", "verbosity": "INFO", "message": "Train finished successfully.", "kpi": {"train_loss": 36.52051544189453}}
+{"date": "8/26/2026", "time": "9:44:5", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR train."}
+{"date": "8/26/2026", "time": "9:44:6", "status": "STARTED", "verbosity": "INFO", "message": "Starting Training Loop."}
+{"date": "8/26/2026", "time": "9:44:8", "status": "RUNNING", "verbosity": "INFO", "message": "Validation mAP : 0.0"}
+{"date": "8/26/2026", "time": "9:44:8", "status": "RUNNING", "verbosity": "INFO", "message": "Validation mAP50 : 0.0"}
+{"date": "8/26/2026", "time": "9:44:8", "status": "RUNNING", "verbosity": "INFO", "message": "Eval metrics generated.", "kpi": {"val_mAP": "0.0", "val_mAP50": "0.0", "val_loss": 2.897110939025879}}
+{"epoch": 0, "step": 1, "max_epoch": 0, "max_step": 1, "time_per_epoch": "0:00:02.825518", "time_per_step": "0:00:01.798430", "eta": "0:00:00", "date": "8/26/2026", "time": "9:44:9", "status": "RUNNING", "verbosity": "INFO", "message": "Training loop in progress", "kpi": {"val_mAP": "0.0", "val_mAP50": "0.0", "val_loss": 2.897110939025879}}
+{"date": "8/26/2026", "time": "9:44:9", "status": "RUNNING", "verbosity": "INFO", "message": "Train metrics generated.", "kpi": {"train_loss": 33.86250305175781}}
+{"date": "8/26/2026", "time": "9:44:9", "status": "RUNNING", "verbosity": "INFO", "message": "Training loop complete.", "kpi": {"train_loss": 33.86250305175781}}
+{"date": "8/26/2026", "time": "9:44:9", "status": "RUNNING", "verbosity": "INFO", "message": "Train finished successfully.", "kpi": {"train_loss": 33.86250305175781}}
+{"date": "8/26/2026", "time": "9:46:58", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR train."}
+{"date": "8/26/2026", "time": "9:46:59", "status": "STARTED", "verbosity": "INFO", "message": "Starting Training Loop."}
+{"date": "8/27/2026", "time": "5:45:47", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR train."}
+{"date": "8/27/2026", "time": "5:45:48", "status": "STARTED", "verbosity": "INFO", "message": "Starting Training Loop."}
+{"date": "8/27/2026", "time": "5:45:50", "status": "RUNNING", "verbosity": "INFO", "message": "Validation mAP : 0.0"}
+{"date": "8/27/2026", "time": "5:45:50", "status": "RUNNING", "verbosity": "INFO", "message": "Validation mAP50 : 0.0"}
+{"date": "8/27/2026", "time": "5:45:50", "status": "RUNNING", "verbosity": "INFO", "message": "Eval metrics generated.", "kpi": {"val_mAP": "0.0", "val_mAP50": "0.0", "val_loss": 2.897110939025879}}
+{"epoch": 0, "step": 1, "max_epoch": 0, "max_step": 1, "time_per_epoch": "0:00:02.499861", "time_per_step": "0:00:01.583833", "eta": "0:00:00", "date": "8/27/2026", "time": "5:45:50", "status": "RUNNING", "verbosity": "INFO", "message": "Training loop in progress", "kpi": {"val_mAP": "0.0", "val_mAP50": "0.0", "val_loss": 2.897110939025879}}
+{"date": "8/27/2026", "time": "5:45:50", "status": "RUNNING", "verbosity": "INFO", "message": "Train metrics generated.", "kpi": {"train_loss": 33.86250305175781}}
+{"date": "8/27/2026", "time": "5:45:50", "status": "RUNNING", "verbosity": "INFO", "message": "Training loop complete.", "kpi": {"train_loss": 33.86250305175781}}
+{"date": "8/27/2026", "time": "5:45:50", "status": "RUNNING", "verbosity": "INFO", "message": "Train finished successfully.", "kpi": {"train_loss": 33.86250305175781}}

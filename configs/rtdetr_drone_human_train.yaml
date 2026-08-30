@@ -8,9 +8,13 @@ dataset:
   val_data_sources:
     image_dir: /home/mahi/Documents/human_detection/data/processed/valid
     json_file: /home/mahi/Documents/human_detection/data/processed/valid/_annotations.coco.json
+  test_data_sources:
+    image_dir: /home/mahi/Documents/human_detection/data/processed/test
+    json_file: /home/mahi/Documents/human_detection/data/processed/test/_annotations.coco.json
   infer_data_sources:
-    image_dir: /home/mahi/Documents/human_detection/data/custom_test
-    classmap: /home/mahi/Documents/human_detection/data/processed/classes.txt
+    image_dir:
+    - /home/mahi/Documents/human_detection/data/processed/valid
+    classmap: /home/mahi/Documents/human_detection/configs/classmap.txt
   num_classes: 2
   batch_size: 2
   workers: 4
@@ -23,8 +27,8 @@ dataset:
     - 640
     - 640
 train:
-  num_epochs: 500
-  checkpoint_interval: 10
+  num_epochs: 50
+  checkpoint_interval: 1
   validation_interval: 1
   precision: fp16
   num_gpus: 1
@@ -33,11 +37,7 @@ train:
   activation_checkpoint: true
   optim:
     optimizer: AdamW
-    lr: 0.0002
+    lr: 5.0e-05
     lr_backbone: 2.0e-05
     weight_decay: 0.0001
   is_dry_run: false
-inference:
-  conf_threshold: 0.3
-  color_map:
-    human: green

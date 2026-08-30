@@ -1,0 +1,10 @@
+{"date": "8/25/2026", "time": "6:33:31", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR evaluate."}
+{"date": "8/25/2026", "time": "6:33:31", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_019.pth"}
+{"date": "8/26/2026", "time": "12:32:9", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR evaluate."}
+{"date": "8/26/2026", "time": "12:32:9", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_030.pth"}
+{"date": "8/26/2026", "time": "12:32:32", "status": "RUNNING", "verbosity": "INFO", "message": "Test metrics generated.", "kpi": {"test_mAP": "0.02617764358332676", "test_mAP50": "0.07807326615594401"}}
+{"date": "8/26/2026", "time": "12:32:32", "status": "RUNNING", "verbosity": "INFO", "message": "Evaluate finished successfully.", "kpi": {"test_mAP": "0.02617764358332676", "test_mAP50": "0.07807326615594401"}}
+{"date": "8/27/2026", "time": "11:48:44", "status": "STARTED", "verbosity": "INFO", "message": "Starting RT-DETR evaluate."}
+{"date": "8/27/2026", "time": "11:48:44", "status": "RUNNING", "verbosity": "INFO", "message": "Loading checkpoint: /home/mahi/Documents/human_detection/results/resnet50_baseline/train/model_epoch_030.pth"}
+{"date": "8/27/2026", "time": "11:49:8", "status": "RUNNING", "verbosity": "INFO", "message": "Test metrics generated.", "kpi": {"test_mAP": "0.04343554250029202", "test_mAP50": "0.12275977941727874"}}
+{"date": "8/27/2026", "time": "11:49:9", "status": "RUNNING", "verbosity": "INFO", "message": "Evaluate finished successfully.", "kpi": {"test_mAP": "0.04343554250029202", "test_mAP50": "0.12275977941727874"}}
